@@ -407,21 +407,21 @@ if (guestForm) {
 
         try {
 
-            const response = await fetch(WORKER_URL, {
+const response = await fetch(WORKER_URL, {
 
-                method: "POST",
+    method: "POST",
 
-                headers: {
+    mode: "cors",
 
-                    "Content-Type": "application/json"
+    headers: {
+        "Content-Type": "text/plain;charset=UTF-8"
+    },
 
-                },
+    body: JSON.stringify(data),
 
-                body: JSON.stringify(data),
+    signal: controller.signal
 
-                signal: controller.signal
-
-            });
+});
 
 
             const result = await response.json();
