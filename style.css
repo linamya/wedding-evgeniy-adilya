@@ -1,3 +1,16 @@
+
+/* =========================================================
+   ЛОКАЛЬНЫЙ ШРИФТ MIAMA
+========================================================= */
+
+@font-face {
+    font-family: "MiamaLocal";
+    src: url("./miamanueva.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
 /* ОСНОВА */
 
 :root {
@@ -71,9 +84,10 @@ body {
 
 .signature .miama-letter,
 .venue-name .miama-letter {
-    font-family: "MiamaNuevaMedium", "Great Vibes", cursive;
-    font-weight: normal;
-    font-style: normal;
+    font-family: "MiamaLocal", "Great Vibes", cursive !important;
+    font-weight: 400 !important;
+    font-style: normal !important;
+    font-synthesis: none;
 }
 
 /* ПЛАВНОЕ ПОЯВЛЕНИЕ */
@@ -352,7 +366,7 @@ body {
     overflow: hidden;
 }
 
-.timing-photo>img {
+.timing-photo > img {
     width: 100%;
     display: block;
 }
@@ -369,7 +383,6 @@ body {
 
     padding: 58% 25px 40px;
 
-    /* Смещение всего текста вправо */
     transform: translate(20px, -100px);
 }
 
@@ -667,10 +680,12 @@ body {
 
     pointer-events: none;
 
-    background: linear-gradient(to bottom,
-            transparent 0%,
-            rgba(0, 0, 0, .04) 70%,
-            rgba(0, 0, 0, .15) 100%);
+    background: linear-gradient(
+        to bottom,
+        transparent 0%,
+        rgba(0, 0, 0, .04) 70%,
+        rgba(0, 0, 0, .15) 100%
+    );
 
     animation: paperShadow .72s ease-out forwards;
 }
@@ -1033,15 +1048,17 @@ body {
     width: 100%;
     height: 100%;
 
-    background: repeating-linear-gradient(90deg,
-            rgba(0, 0, 0, .20) 0,
-            rgba(0, 0, 0, .20) 3vw,
-            rgba(255, 255, 255, .10) 5vw,
-            rgba(255, 255, 255, .10) 7vw,
-            rgba(0, 0, 0, .22) 10vw,
-            rgba(0, 0, 0, .22) 13vw,
-            rgba(255, 255, 255, .06) 16vw,
-            rgba(255, 255, 255, .06) 18vw);
+    background: repeating-linear-gradient(
+        90deg,
+        rgba(0, 0, 0, .20) 0,
+        rgba(0, 0, 0, .20) 3vw,
+        rgba(255, 255, 255, .10) 5vw,
+        rgba(255, 255, 255, .10) 7vw,
+        rgba(0, 0, 0, .22) 10vw,
+        rgba(0, 0, 0, .22) 13vw,
+        rgba(255, 255, 255, .06) 16vw,
+        rgba(255, 255, 255, .06) 18vw
+    );
 
     transform: scaleX(1.08);
 
@@ -1056,11 +1073,13 @@ body {
     inset: 0;
     pointer-events: none;
 
-    background: linear-gradient(90deg,
-            rgba(0, 0, 0, .25),
-            transparent 18%,
-            transparent 82%,
-            rgba(0, 0, 0, .28));
+    background: linear-gradient(
+        90deg,
+        rgba(0, 0, 0, .25),
+        transparent 18%,
+        transparent 82%,
+        rgba(0, 0, 0, .28)
+    );
 }
 
 .curtain-center-line {
